@@ -1,0 +1,3 @@
+[submodule "django-projects"]
+	path = django-projects
+	url = https://github.com/Rupeshycho/django-projects.git
